@@ -7,7 +7,6 @@ The advantage of using a free instance of an AWS compute node as a proxy is that
 
 
 * * *
-Stage 1: 
 - [ ] Stage 1: Create an AWS Instance
 - [ ] Stage 2: Create an Elastic IP for the instance
 - [ ] Stage 3: Setup Dynamic IP for home server
