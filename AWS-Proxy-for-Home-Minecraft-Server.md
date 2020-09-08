@@ -20,15 +20,15 @@ The advantage of using a free instance of an AWS compute node as a proxy is that
 
 1. Sign up for an Amazon AWS Account
 2. Search for EC2 (Virtual Servers in the Cloud)
-![](/traxeon/aws_minecraft_proxy/blob/master/_resources/349533a8040e492b9be1df389736ab97.png)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/349533a8040e492b9be1df389736ab97.png =250x)
 3. Select Launch Instance
 
-![](/traxeon/aws_minecraft_proxy/blob/master/_resources/9c7d589a21b5408d96d65a93d280a826.png)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/9c7d589a21b5408d96d65a93d280a826.png =250x)
 
 4. Enter ec2 in the search bar and press enter.
 5. Select the Amazon Linux 2 AMI (HVM)  - Free tier eligible  (x86 version)
 
-![](/traxeon/aws_minecraft_proxy/blob/master/_resources/b976932520ca483c8cd436975483cfbd.png)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/b976932520ca483c8cd436975483cfbd.png =250x)
 
 6. Select the t2.micro instance (labeled "free tier eligible")
 ![](/traxeon/aws_minecraft_proxy/blob/master/_resources/6e3b8fbdccb8435d8e11c5d56227e631.png)
