@@ -3,7 +3,7 @@ Author: K. Kauffman
 * * *
 Note: These instructions focus on the AWS proxy server and do not cover setting up the Minecraft server itself. 
 
-The advantage of using a free instance of an AWS compute node as a proxy is that the instance inherits the reliability and resilience of Amazon cloud service.  The instance is not likely to go offline and the network protections can prevent DDoS and other attacks on the home network.
+The advantage of using a free instance of an AWS compute node as a proxy is that the instance inherits the reliability and resilience of Amazon cloud services.  The instance is not likely to go offline and the network protections can prevent DDoS and other attacks.
 
 
 * * *
