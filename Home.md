@@ -22,19 +22,19 @@ Stage 1:
 1. Sign up for an Amazon AWS Account
 2. Search for EC2 (Virtual Servers in the Cloud)
 
-![fb3044a75aa801df2919bd4adb0aa83e.png](/traxeon/aws_minecraft_proxy/blob/master/_resources/137cf17cfe3a48dfb1649c0b1a4fae86.png)
+![fb3044a75aa801df2919bd4adb0aa83e.png](/traxeon/aws_minecraft_proxy/blob/master/_resources/fb3044a75aa801df2919bd4adb0aa83e.png)
 
 3. Select Launch Instance
 
-![438fd0ed0b790e1d7513d2b53a3d5e51.png](:/9c7d589a21b5408d96d65a93d280a826)
+![438fd0ed0b790e1d7513d2b53a3d5e51.png](/traxeon/aws_minecraft_proxy/blob/master/_resources/9c7d589a21b5408d96d65a93d280a826)
 
 4. Enter ec2 in the search bar and press enter.
 5. Select the Amazon Linux 2 AMI (HVM)  - Free tier eligible  (x86 version)
 
-![105638f7b2be7bc78fea8d02603daef0.png](:/b976932520ca483c8cd436975483cfbd)
+![105638f7b2be7bc78fea8d02603daef0.png](/traxeon/aws_minecraft_proxy/blob/master/_resources/b976932520ca483c8cd436975483cfbd)
 
 6. Select the t2.micro instance (labeled "free tier eligible")
-![a46cca30ea11cf252a145b179be4879e.png](:/6e3b8fbdccb8435d8e11c5d56227e631)
+![a46cca30ea11cf252a145b179be4879e.png](/traxeon/aws_minecraft_proxy/blob/master/_resources/6e3b8fbdccb8435d8e11c5d56227e631)
 
 7. Select the Review and Launch button (lower right of screen)
 ![c372544a5281f192434c7e133d50166e.png](:/e0f6114c1c00472b9cd65f036385731f)
