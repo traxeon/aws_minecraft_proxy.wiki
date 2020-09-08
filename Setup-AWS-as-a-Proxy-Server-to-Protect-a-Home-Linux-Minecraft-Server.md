@@ -20,7 +20,7 @@ Stage 1:
 
 1. Sign up for an Amazon AWS Account
 2. Search for EC2 (Virtual Servers in the Cloud)
-!(/traxeon/aws_minecraft_proxy/blob/master/_resources/349533a8040e492b9be1df389736ab97.png)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/349533a8040e492b9be1df389736ab97.png)
 3. Select Launch Instance
 
 (/traxeon/aws_minecraft_proxy/blob/master/_resources/9c7d589a21b5408d96d65a93d280a826)
