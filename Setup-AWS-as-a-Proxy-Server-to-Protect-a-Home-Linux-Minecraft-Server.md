@@ -28,16 +28,16 @@ Stage 1:
 4. Enter ec2 in the search bar and press enter.
 5. Select the Amazon Linux 2 AMI (HVM)  - Free tier eligible  (x86 version)
 
-![105638f7b2be7bc78fea8d02603daef0.png](/traxeon/aws_minecraft_proxy/blob/master/_resources/b976932520ca483c8cd436975483cfbd)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/b976932520ca483c8cd436975483cfbd.png)
 
 6. Select the t2.micro instance (labeled "free tier eligible")
-![a46cca30ea11cf252a145b179be4879e.png](/traxeon/aws_minecraft_proxy/blob/master/_resources/6e3b8fbdccb8435d8e11c5d56227e631)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/6e3b8fbdccb8435d8e11c5d56227e631.png)
 
 7. Select the Review and Launch button (lower right of screen)
-![c372544a5281f192434c7e133d50166e.png](:/e0f6114c1c00472b9cd65f036385731f)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/e0f6114c1c00472b9cd65f036385731f.png)
 
 8. On the next screen select Launch
-![77d440ac80c5a99ee0fef14f4960d0ab.png](:/bd3970bc30bb43e484921db3507f231a)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/bd3970bc30bb43e484921db3507f231a.png)
 
 9. After this, the prompt will ask to create a key pair.  
 - 9a. Provide a Key pair name
@@ -45,7 +45,7 @@ Stage 1:
 - 9c. Launch Instance
 (Remember where you store this file.  You need it for SSH access.)
 
-![f3c1acbbe9f12691475595ac89b0b09d.png](:/d0fa632799b64a5a87aba9023c348227)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/d0fa632799b64a5a87aba9023c348227.png)
 
 10. Select View Instances
 
@@ -58,21 +58,21 @@ Assigning an Elastic IP means the instance will always have the same IP address.
 When creating an Elastic IP it must be associated to a running instance.  If the Elastic IP exists and no instance is running against it, Amazon will charge a small fee to maintain it.  As of this writing, the Elastic IP is currently free when assigning it to an instance.  We do this first to prevent us from having to reconfigure the proxy later.
 
 1. Select Elastic IPs from the left side of the AWS Console
-![0738352fa236e3cbc595905b591f87b1.png](:/6ba859b5b0e04a529cfbfaa8bf0a5201)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/6ba859b5b0e04a529cfbfaa8bf0a5201.png)
 
 2. Select Allocate Elastic IP address in the top right
-![172c2a32d7263d5b907021acbde19175.png](:/e8973838a4414357add1623f9be4dbb9)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/e8973838a4414357add1623f9be4dbb9.png)
 
 3. Leave the defaults on Allocate Elastic IP address screen and select Allocate
 
 4. Select the Elastic IP that was created by checking the box, then in the Actions drop down select Associated Elastic IP address
-![f29e51ffc1698247c8235159551f68f2.png](:/a90ef4fb8f1d4cef9b0fcc0f7f301b89)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/a90ef4fb8f1d4cef9b0fcc0f7f301b89.png)
 
 5. On the Associate Elastic IP address page, select the instance you just created and its private IP. Then select the Associate button
-![f6818900f2d6178ef1c471de1f3a99b1.png](:/fbf97acd0d8c4808b6479d734a7042cc)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/fbf97acd0d8c4808b6479d734a7042cc.png)
 
 6. Return to Instances and your instance should reflect the Elastic IP address you just assigned.
-![f95b6c44183f0ec25af667920f002b63.png](:/137cf17cfe3a48dfb1649c0b1a4fae86)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/137cf17cfe3a48dfb1649c0b1a4fae86.png)
 
 This instance is now available using the Elastic IP address established in this step.  It was possible to access it using the previous Public IP that was assigned to the instance.
 
@@ -112,7 +112,7 @@ Next, the AWS instance and its Elastic IP need to be opened up for access to por
 
 From the Security Groups menu option, select the "launch-wizard-1" check box and from **Action** select **Edit inbound rules**.
 
-![5da222768a9d18e5836f93e8716eab38.png](:/8c246eb3aae446f7a827203018c95e4a)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/8c246eb3aae446f7a827203018c95e4a.png)
 
 On the resulting screen, Add rule:
 Type: Custom TCP
@@ -121,7 +121,7 @@ Source: Custom | 0.0.0.0/0
 Description (optional): Minecraft Proxy
 SAVE RULE
 
-![60e41251b6dd9c66eaf14d5a0a96e225.png](:/9f7c7cbcdef14f71b8ba1c6dc370d8b2)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/9f7c7cbcdef14f71b8ba1c6dc370d8b2.png)
 
 **Stage 4: Complete. Server Ready to accept connections on port 25565**
 * * *
@@ -188,7 +188,7 @@ We first need to enable the service so that it will start on system restart.  Af
 
 ``` 
 This is what successful status check looks like (ip addresses redacted)
-![723acbc9d2a850828128634ac45ad19b.png](:/eebdc198645246ab8950728b9c7aef98)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/eebdc198645246ab8950728b9c7aef98.png)
 
 If you get an error message, then its likely a misconfiguration in the /etc/sslh.cfg file.
 
@@ -214,7 +214,7 @@ By not publishing your home ip address for your Minecraft server, it reduced the
 ## Logical View
 Note: The following view does not represent the actual routing of traffic, but rather reflects the logical flow. 
 
-![cd3cab71d8149706d54f4fdf5ddd19e3.png](:/a78f441206894d3d9e3dc61838f0c150)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/a78f441206894d3d9e3dc61838f0c150.png)
 
 
 
