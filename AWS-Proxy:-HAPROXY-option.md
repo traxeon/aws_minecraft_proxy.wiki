@@ -46,8 +46,7 @@ Create a backup of the original file.
 `sudo cp /etc/haproxy/haproxy.conf /etc/haproxy/haproxy.conf.orig`
 
 haproxy is designed to take traffic and balance it across multiple instances.  In this case, this configuration will only balance it to a single instance.
-
-`
+```
 global
 log         127.0.0.1 local2
 
@@ -86,4 +85,4 @@ backend minecraft_proxy
     balance     static-rr 
     mode 	tcp
     server      static <your-noip-home-domainname>:25565 check
-`
+```
