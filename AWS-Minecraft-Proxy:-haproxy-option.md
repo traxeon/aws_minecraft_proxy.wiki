@@ -1,6 +1,6 @@
 2020.09.08 Author: K. Kauffman
 
-*****Read the full instructions from the sslh setup before attempting this optional instruction.**
+*****Read the full instructions from the sslh setup before attempting this optional instruction.*****
 
 https://github.com/traxeon/aws_minecraft_proxy/wiki/AWS-Minecraft-Proxy:-sslh-option 
 
