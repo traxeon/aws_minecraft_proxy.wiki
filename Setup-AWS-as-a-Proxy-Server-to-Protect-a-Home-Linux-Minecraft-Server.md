@@ -1,4 +1,5 @@
 2020.SEPT.07
+Author: K. Kauffman
 * * *
 Note: These instructions focus on the AWS proxy server and do not cover setting up the Minecraft server itself. 
 
