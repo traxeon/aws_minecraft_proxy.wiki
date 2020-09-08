@@ -1,6 +1,7 @@
 2020.09.08 Author: K. Kauffman
 
 Please read the full instructions from the sslh setup before attempting this optional instruction.
+
 https://github.com/traxeon/aws_minecraft_proxy/wiki/AWS-Minecraft-Proxy:-sslh-option 
 
 For the AWS based Minecraft proxy, the configuration was based on sslh.   This can also be accomplished by using haproxy.  The order for some of the stages in this process can be changed, depending on personal preference.
