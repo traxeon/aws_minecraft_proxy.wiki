@@ -42,15 +42,19 @@ Option 1: Native AWS
 
 Option 2: Downloaded RPM
 After installing the RPM, use it to install
+
 `sudo yum install <filename>.rpm`
 
 After install haproxy, the configuration file can be located at:
+
 `> /etc/haproxy/haproxy.conf`
 
 Create a backup of the original file.
+
 `sudo cp /etc/haproxy/haproxy.conf /etc/haproxy/haproxy.conf.orig`
 
 haproxy is designed to take traffic and balance it across multiple instances.  In this case, this configuration will only balance it to a single instance.
+
 ```
 global
     log         127.0.0.1 local2
@@ -104,6 +108,7 @@ Note: I could probably clean this up more since there are a few repeated configu
 If the AWS default package was not used, the startup script may need to be adjusted.  The haproxy install path for AWS is /usr/local/sbin/haproxy.    The downloaded package installed to the path /usr/sbin/haproxy (without local).   Because I began with the AWS default install, then installed the downloaded (upgraded) version later, I had to update the paths in the startup script to remove "local" in /usr/lib/systemd/system/haproxy.service.  Once I made this change, the instances started without issue.  
 
 If you do change the systemd file, remember to update systemd with:
+
 `> sudo systemctl daemon-reload`
 
 At this point haproxy is configured and ready to start.
@@ -114,6 +119,7 @@ At this point haproxy is configured and ready to start.
 Assuming it is running, start Minecraft and try to connect as before with sslh.   The only difference now is that haproxy will now handle the requests rather than sslh.
 
 Assuming all is working, make sure to enable the service.
+
 `> sudo systemctl enable haproxy`
 
 **Stage 4: Complete. haproxy handling Minecraft requests**
