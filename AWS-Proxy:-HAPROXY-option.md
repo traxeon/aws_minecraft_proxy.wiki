@@ -3,10 +3,10 @@
 For the AWS based Minecraft proxy, the configuration was based on sslh.   This can also be accomplished by using haproxy.  The order for some of the stages in this process can be changed, depending on personal preference.
 
 ***
--[] Stage 1. Access the AWS instance
--[] Stage 2. Disable the sslh service
--[] Stage 3. Install and configure HAproxy
--[] Stage 4. Run and test haproxy
+- [ ] Stage 1. Access the AWS instance
+- [ ] Stage 2. Disable the sslh service
+- [ ] Stage 3. Install and configure HAproxy
+- [ ] Stage 4. Run and test haproxy
 
 ***
 
