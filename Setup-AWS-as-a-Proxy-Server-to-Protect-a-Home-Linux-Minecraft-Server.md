@@ -23,7 +23,7 @@ Stage 1:
 ![](/traxeon/aws_minecraft_proxy/blob/master/_resources/349533a8040e492b9be1df389736ab97.png)
 3. Select Launch Instance
 
-(/traxeon/aws_minecraft_proxy/blob/master/_resources/9c7d589a21b5408d96d65a93d280a826)
+![](/traxeon/aws_minecraft_proxy/blob/master/_resources/9c7d589a21b5408d96d65a93d280a826.png)
 
 4. Enter ec2 in the search bar and press enter.
 5. Select the Amazon Linux 2 AMI (HVM)  - Free tier eligible  (x86 version)
