@@ -1,4 +1,4 @@
-
+2020.SEPT.07
 ## Setup AWS as a Proxy Server to protect a home Linux Minecraft server ## 
 * * *
 Note: These instructions focus on the AWS proxy server and do not cover setting up the Minecraft server itself. 
